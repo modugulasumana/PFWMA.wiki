@@ -12,7 +12,7 @@ HTML output obtained :
 
 2.CSS Task
 
-a) changes made to google tab (bell icon, user icon, added my recently used tabs below search bar)
+a) changes made to google tab code (bell icon, user icon, added my recently used tabs below search bar):
 ![HTML code screenshot](https://github.com/modugulasumana/PFWMA/blob/2a840cd4856779fbf1527cfb890fb8b08b9ece9e/Documentation/GoogleTask-code.png)
 ![HTML code screenshot](https://github.com/modugulasumana/PFWMA/blob/2a840cd4856779fbf1527cfb890fb8b08b9ece9e/Documentation/GoogleTask-css1.png)
 ![HTML code screenshot](https://github.com/modugulasumana/PFWMA/blob/2a840cd4856779fbf1527cfb890fb8b08b9ece9e/Documentation/GoogleTask-css2.png)
@@ -20,4 +20,5 @@ a) changes made to google tab (bell icon, user icon, added my recently used tabs
 output 2a:
 ![HTML code screenshot](https://github.com/modugulasumana/PFWMA/blob/2a840cd4856779fbf1527cfb890fb8b08b9ece9e/Documentation/GoogleTask-output.png)
 
-b) color cube task
+b) color cube task code:
+![HTML code screenshot](https://github.com/modugulasumana/PFWMA/blob/2a840cd4856779fbf1527cfb890fb8b08b9ece9e/Documentation/CubeTask-code.png)
