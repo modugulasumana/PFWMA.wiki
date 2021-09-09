@@ -10,3 +10,4 @@ HTML output obtained :
 
 2.CSS Task
 a) changes made to google tab (bell icon, user icon, added my recently used tabs below search bar)
+![HTML code screenshot](https://github.com/modugulasumana/PFWMA/blob/2a840cd4856779fbf1527cfb890fb8b08b9ece9e/Documentation/GoogleTask-code.png)
